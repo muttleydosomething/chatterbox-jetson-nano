@@ -21,3 +21,7 @@ Thumbs.db
 
 # Env files (never commit tokens)
 .env
+
+# Native Myth build outputs and workshop dependencies
+rust/target/
+rust/workshop/node_modules/
